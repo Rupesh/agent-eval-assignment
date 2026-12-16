@@ -1,3 +1,4 @@
+![Agent Evaluation Assignment Banner](assets/banner.png)
 # Agent Evaluation Assignment: Evaluation-Driven Development with Lateral Thinking and the Four Causes
 
 A theoretical, paper-based exercise: design the full evaluation approach for an LLM agent **without writing code**.
