@@ -35,18 +35,18 @@
 
 ```mermaid
 flowchart LR
-  U[Employee or manager] --> A[Session auth and RBAC]
-  A --> C[Context engine]
-  C --> P[LLM reasoning and planning]
-  P --> K[Policy knowledge base with jurisdiction and validity filter]
-  P --> T[Read-only HRIS tools]
-  P --> M[Session memory]
-  P --> G[Output guardrails]
-  G --> O[Response or intake packet]
-  G --> H[Human HR specialist handoff]
-  P -.-> L[(Audit log)]
-  T -.-> L
-  K -.-> L
+  U["Employee or manager"] --> A["Session auth and RBAC"]
+  A --> C["Context engine"]
+  C --> P["LLM reasoning and planning"]
+  P --> K["Policy knowledge base with jurisdiction and validity filter"]
+  P --> T["Read-only HRIS tools"]
+  P --> M["Session memory"]
+  P --> G["Output guardrails"]
+  G --> O["Response or intake packet"]
+  G --> H["Human HR specialist handoff"]
+  P --> L["Audit log"]
+  T --> L
+  K --> L
 ```
 
 **Cause tags** (used in Extension B): M = Material, F = Formal, E = Efficient, Fi = Final. Tags are the dominant cause under the working definitions in `extensions/four-causes-diagnosis.md`.
